@@ -1,0 +1,12 @@
+{
+  "CISO": {
+    "daily_max_threshold_c": 33.800000000000004,
+    "complete_development_days": 1825,
+    "minimum_consecutive_days": 3
+  },
+  "ERCO": {
+    "daily_max_threshold_c": 37.375,
+    "complete_development_days": 1825,
+    "minimum_consecutive_days": 3
+  }
+}

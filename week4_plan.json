@@ -1,0 +1,31 @@
+{
+  "primary_models": {
+    "CISO": "xgboost_no_weather",
+    "ERCO": "mlp_no_weather"
+  },
+  "model_settings": "Unchanged from Week 3",
+  "test_start_inclusive": "2024-01-01",
+  "test_end_exclusive": "2026-01-01",
+  "training_end_exclusive": "2023-12-31",
+  "forecast_issue": "12:00 UTC on the preceding day",
+  "demand_reporting_delay_hours": 12,
+  "retrain_during_test": false,
+  "interval_method": "2023 absolute-error 90th percentile",
+  "interval_calibration": {
+    "CISO": {
+      "model": "xgboost_no_weather",
+      "calibration_hours": 8754,
+      "half_width_mwh": 2722.8046875
+    },
+    "ERCO": {
+      "model": "mlp_no_weather",
+      "calibration_hours": 8760,
+      "half_width_mwh": 5785.839364852647
+    }
+  },
+  "heat_wave_rule": {
+    "temperature": "Existing four-location temperature proxy",
+    "threshold": "95th percentile of complete local-day maximum temperatures in 2019 through 2023",
+    "minimum_consecutive_days": 3
+  }
+}
